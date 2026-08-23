@@ -1,14 +1,39 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html class="dark" lang="en-US">
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WLQBC70SQJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WLQBC70SQJ');
+    </script>
+
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>GiftRewards US Giveaway</title>
+    <title>Free Gift Cards Giveaway (2026) - US Residents Only</title>
+    
+    <!-- US Geo & SEO Meta Tags -->
+    <meta name="description" content="Claim your exclusive Walmart, PayPal, or Amazon gift card up to $1000. Instant digital delivery for verified US residents." />
+    <meta name="keywords" content="free gift card, paypal cash giveaway, walmart gift card, amazon gift card us" />
+    <meta name="robots" content="index, follow" />
+    <meta name="geo.region" content="US" />
+    <meta name="geo.placename" content="United States" />
+    <meta name="target" content="USA" />
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Exclusive US Gift Cards Giveaway (2026)" />
+    <meta property="og:description" content="Instant $100 to $1000 Gift Cards for US Residents. Claim yours before daily stock runs out!" />
+    <meta property="og:type" content="website" />
+
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <!-- Confetti Fireworks Library -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+    
     <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -65,7 +90,6 @@
             100% { transform: translate3d(-50%, 0, 0); }
         }
 
-        /* Explosive Bomb Blast Animation */
         @keyframes blastIn {
             0% {
                 opacity: 0;
@@ -103,7 +127,6 @@
             animation: screenShake 0.4s ease-in-out;
         }
 
-        /* Realistic Plastic Card Styling */
         .real-card {
             box-shadow: 0 15px 35px rgba(0,0,0,0.6), inset 0 1px 1px rgba(255,255,255,0.3);
             transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -113,7 +136,6 @@
             box-shadow: 0 25px 45px rgba(0,0,0,0.8), 0 0 30px rgba(255,215,0,0.3);
         }
 
-        /* Card Chip Texture */
         .emv-chip {
             background: linear-gradient(135deg, #FFE082 0%, #FFB300 50%, #FF8F00 100%);
             border: 1px solid #FF6F00;
@@ -122,7 +144,7 @@
     </style>
 </head>
 <body id="body-container" class="bg-background text-white font-sans min-h-screen flex flex-col relative overflow-x-hidden">
-    <!-- WebGL Shader Background -->
+    <!-- WebGL Background -->
     <div class="fixed inset-0 z-[-1]">
         <canvas id="shader-canvas" class="w-full h-full"></canvas>
         <div class="absolute inset-0 bg-gradient-to-b from-surface/40 to-background/90 mix-blend-multiply"></div>
@@ -134,7 +156,7 @@
             <div class="flex items-center gap-3">
                 <span class="font-black text-xl md:text-2xl bg-gradient-to-r from-blue-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent tracking-tight">PremiumGiveaways</span>
                 <span class="hidden md:inline-flex items-center gap-1 bg-red-500/20 text-red-400 border border-red-500/30 text-xs px-2.5 py-1 rounded-full font-bold">
-                    <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span> Live Deals
+                    <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span> Live Deals (USA)
                 </span>
             </div>
             
@@ -150,7 +172,7 @@
         <!-- Hero Header -->
         <div class="text-center mb-8 max-w-3xl">
             <div class="inline-flex items-center gap-2 bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 border border-blue-400/30 px-4 py-1.5 rounded-full text-blue-300 text-xs font-bold mb-4 uppercase tracking-wider">
-                <span class="material-symbols-outlined text-sm text-yellow-400">stars</span> Official 2026 Rewards Program
+                <span class="material-symbols-outlined text-sm text-yellow-400">stars</span> Official 2026 US Rewards Program
             </div>
             <h1 class="text-4xl md:text-6xl font-black mb-4 leading-tight">
                 Claim Your <span class="bg-gradient-to-r from-blue-400 via-cyan-300 to-yellow-400 bg-clip-text text-transparent">Exclusive</span> Gift Card
@@ -179,16 +201,13 @@
             </div>
         </div>
 
-        <!-- REAL PHYSICAL CREDIT/GIFT CARDS GRID -->
+        <!-- GIFT CARDS GRID -->
         <div class="w-full max-w-5xl mb-16">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 
-                <!-- REAL WALMART GIFT CARD -->
+                <!-- WALMART CARD -->
                 <div class="real-card aspect-credit-card w-full rounded-2xl p-5 cursor-pointer relative overflow-hidden bg-gradient-to-br from-blue-700 via-blue-600 to-blue-900 border border-blue-400/40 flex flex-col justify-between group" onclick="openModal('Walmart')">
-                    <!-- Shiny Overlay Effect -->
                     <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none"></div>
-                    
-                    <!-- Top Row: Chip + Brand Logo -->
                     <div class="flex justify-between items-start z-10">
                         <div class="w-10 h-8 emv-chip rounded-md relative overflow-hidden flex items-center justify-center">
                             <div class="w-full h-[1px] bg-amber-800/40 absolute top-2"></div>
@@ -200,16 +219,12 @@
                             <p class="text-[11px] font-black text-white tracking-widest uppercase">WALMART</p>
                         </div>
                     </div>
-
-                    <!-- Card Number Simulation -->
                     <div class="z-10 my-auto">
                         <p class="text-xs text-blue-200 uppercase font-semibold tracking-wider opacity-80">Gift Card Pass</p>
                         <p class="text-base md:text-lg font-mono font-bold tracking-widest text-white text-shadow drop-shadow">
                             •••• •••• •••• <span class="text-yellow-400">2026</span>
                         </p>
                     </div>
-
-                    <!-- Card Bottom Row: Denomination & Action -->
                     <div class="flex justify-between items-end z-10">
                         <div>
                             <p class="text-[9px] uppercase tracking-wider text-blue-200">MAX VALUE</p>
@@ -221,12 +236,9 @@
                     </div>
                 </div>
 
-                <!-- REAL PAYPAL GIFT CARD -->
+                <!-- PAYPAL CARD -->
                 <div class="real-card aspect-credit-card w-full rounded-2xl p-5 cursor-pointer relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-950 to-cyan-800 border border-cyan-400/40 flex flex-col justify-between group" onclick="openModal('PayPal')">
-                    <!-- Shiny Overlay Effect -->
                     <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-cyan-300/10 to-transparent pointer-events-none"></div>
-                    
-                    <!-- Top Row: Chip + Brand Logo -->
                     <div class="flex justify-between items-start z-10">
                         <div class="w-10 h-8 emv-chip rounded-md relative overflow-hidden flex items-center justify-center">
                             <div class="w-full h-[1px] bg-amber-800/40 absolute top-2"></div>
@@ -238,16 +250,12 @@
                             <p class="text-[11px] font-black text-white tracking-widest uppercase">PAYPAL</p>
                         </div>
                     </div>
-
-                    <!-- Card Number Simulation -->
                     <div class="z-10 my-auto">
                         <p class="text-xs text-cyan-200 uppercase font-semibold tracking-wider opacity-80">Instant Digital Cash</p>
                         <p class="text-base md:text-lg font-mono font-bold tracking-widest text-white text-shadow drop-shadow">
                             •••• •••• •••• <span class="text-cyan-300">2026</span>
                         </p>
                     </div>
-
-                    <!-- Card Bottom Row: Denomination & Action -->
                     <div class="flex justify-between items-end z-10">
                         <div>
                             <p class="text-[9px] uppercase tracking-wider text-cyan-200">MAX VALUE</p>
@@ -259,12 +267,9 @@
                     </div>
                 </div>
 
-                <!-- REAL AMAZON GIFT CARD -->
+                <!-- AMAZON CARD -->
                 <div class="real-card aspect-credit-card w-full rounded-2xl p-5 cursor-pointer relative overflow-hidden bg-gradient-to-br from-zinc-900 via-neutral-800 to-amber-700 border border-amber-400/40 flex flex-col justify-between group" onclick="openModal('Amazon')">
-                    <!-- Shiny Overlay Effect -->
                     <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-amber-300/10 to-transparent pointer-events-none"></div>
-                    
-                    <!-- Top Row: Chip + Brand Logo -->
                     <div class="flex justify-between items-start z-10">
                         <div class="w-10 h-8 emv-chip rounded-md relative overflow-hidden flex items-center justify-center">
                             <div class="w-full h-[1px] bg-amber-800/40 absolute top-2"></div>
@@ -276,16 +281,12 @@
                             <p class="text-[11px] font-black text-white tracking-widest uppercase">AMAZON</p>
                         </div>
                     </div>
-
-                    <!-- Card Number Simulation -->
                     <div class="z-10 my-auto">
                         <p class="text-xs text-amber-200 uppercase font-semibold tracking-wider opacity-80">eGift Shopping Pass</p>
                         <p class="text-base md:text-lg font-mono font-bold tracking-widest text-white text-shadow drop-shadow">
                             •••• •••• •••• <span class="text-amber-400">2026</span>
                         </p>
                     </div>
-
-                    <!-- Card Bottom Row: Denomination & Action -->
                     <div class="flex justify-between items-end z-10">
                         <div>
                             <p class="text-[9px] uppercase tracking-wider text-amber-200">MAX VALUE</p>
@@ -300,7 +301,7 @@
             </div>
         </div>
 
-        <!-- HOW IT WORKS SECTION -->
+        <!-- HOW IT WORKS -->
         <div class="w-full max-w-5xl mb-16">
             <h2 class="text-3xl font-black text-center mb-8 bg-gradient-to-r from-blue-400 to-yellow-400 bg-clip-text text-transparent">How To Claim In 3 Simple Steps</h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -314,7 +315,7 @@
                     <h4 class="text-lg font-bold mb-2">Pick Value Amount</h4>
                     <p class="text-sm text-slate-300">Select your preferred reward value from $100 up to $1000.</p>
                 </div>
-                <div class="glass-panel p-6 rounded-2xl text-center border border-white/10 relative">
+                <div class="glass-panel p-6 rounded-2xl text-center border border-yellow-500/20 relative">
                     <div class="w-12 h-12 bg-yellow-500/20 border border-yellow-400 text-yellow-400 font-black rounded-full flex items-center justify-center text-xl mx-auto mb-4">3</div>
                     <h4 class="text-lg font-bold mb-2">Instant Code Reveal</h4>
                     <p class="text-sm text-slate-300">Complete quick verification and get your digital claim code.</p>
@@ -322,7 +323,7 @@
             </div>
         </div>
 
-        <!-- TRUST BADGES BAR -->
+        <!-- TRUST BADGES -->
         <div class="w-full max-w-4xl glass-panel p-6 rounded-2xl mb-12 border border-white/10 flex flex-wrap items-center justify-around gap-6 text-center">
             <div class="flex items-center gap-3">
                 <span class="material-symbols-outlined text-3xl text-emerald-400">encrypted</span>
@@ -347,7 +348,7 @@
             </div>
         </div>
 
-        <!-- FAQ ACCORDION SECTION -->
+        <!-- FAQ ACCORDION -->
         <div class="w-full max-w-4xl glass-panel p-8 rounded-3xl mb-16 border border-white/10">
             <h3 class="text-2xl font-black mb-6 text-center text-white">Frequently Asked Questions</h3>
             <div class="space-y-4">
@@ -381,10 +382,10 @@
             </div>
         </div>
 
-        <!-- Social Proof / Reviews Section -->
+        <!-- REVIEWS -->
         <div class="w-full max-w-4xl glass-panel p-8 rounded-3xl mb-16 border border-blue-500/20">
             <h3 class="text-xl font-black mb-6 text-center flex items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-gold">verified_user</span> Verified Winners Feedback
+                <span class="material-symbols-outlined text-gold">verified_user</span> Verified US Winners Feedback
             </h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div class="bg-slate-900/80 p-5 rounded-2xl border border-blue-500/20">
@@ -401,7 +402,7 @@
         </div>
     </main>
 
-    <!-- FOOTER SECTION -->
+    <!-- FOOTER -->
     <footer class="w-full bg-slate-950/90 border-t border-white/10 relative z-20 pt-10 pb-8 px-gutter text-slate-400 text-xs">
         <div class="max-w-container-max-width mx-auto flex flex-col items-center text-center">
             
@@ -409,26 +410,22 @@
                 <span class="font-black text-lg bg-gradient-to-r from-blue-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent">PremiumGiveaways</span>
             </div>
 
-            <!-- Policy Links -->
             <div class="flex flex-wrap justify-center gap-6 mb-6 font-semibold text-slate-300">
                 <a href="#" class="hover:text-yellow-400 transition-colors">Privacy Policy</a>
                 <a href="#" class="hover:text-yellow-400 transition-colors">Terms of Service</a>
                 <a href="#" class="hover:text-yellow-400 transition-colors">FTC Disclosure</a>
                 <a href="#" class="hover:text-yellow-400 transition-colors">Contact Support</a>
-                <a href="#" class="hover:text-yellow-400 transition-colors">DMCA Notice</a>
             </div>
 
-            <!-- Mandatory Legal Disclaimers -->
             <div class="max-w-3xl space-y-3 leading-relaxed text-[11px] text-slate-500 mb-6">
                 <p>
-                    <strong>Disclaimer:</strong> This website is an independent rewards portal and is not affiliated with, endorsed, sponsored, or created by Walmart, PayPal, or Amazon. All trademarks, logos, and brand names are the property of their respective owners.
+                    <strong>Disclaimer:</strong> This website is an independent rewards portal and is not affiliated with, endorsed, sponsored, or created by Walmart, PayPal, or Amazon. All trademarks belong to their respective owners.
                 </p>
                 <p>
-                    Offers are subject to availability for verified United States residents only. Completion of sponsor tasks or surveys may be required to claim promotional gift card values.
+                    Offers are subject to availability for verified United States residents only. Completion of sponsor tasks or surveys may be required to claim gift card values.
                 </p>
             </div>
 
-            <!-- Copyright -->
             <div class="border-t border-white/5 w-full pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
                 <p>© 2026 PremiumGiveaways Inc. All Rights Reserved.</p>
                 <div class="flex items-center gap-1 text-emerald-400 font-semibold">
@@ -438,7 +435,7 @@
         </div>
     </footer>
 
-    <!-- LIVE FLOATING WINNER TOAST -->
+    <!-- LIVE FLOATING TOAST -->
     <div id="winner-toast" class="fixed bottom-4 left-4 z-50 glass-panel p-4 rounded-2xl border border-emerald-400/40 shadow-2xl flex items-center gap-3 transform translate-y-24 opacity-0 transition-all duration-500 max-w-xs">
         <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-lg">🎉</div>
         <div>
@@ -447,14 +444,14 @@
         </div>
     </div>
 
-    <!-- EXPLOSIVE ANIMATED POPUP MODAL -->
+    <!-- POPUP MODAL -->
     <div id="reward-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-xl hidden transition-all duration-300">
         <div id="modal-box" class="glass-panel p-6 md:p-8 rounded-3xl max-w-lg w-full relative border-2 border-yellow-400/50 shadow-2xl">
             <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1 rounded-full hover:bg-white/10 transition-colors z-20">
                 <span class="material-symbols-outlined block">close</span>
             </button>
 
-            <!-- Step 1: Options -->
+            <!-- Step 1 -->
             <div id="modal-step-values" class="block text-center">
                 <div class="inline-block bg-gradient-to-r from-yellow-400 to-amber-500 text-slate-950 p-3 rounded-2xl mb-2 shadow-lg animate-bounce">
                     <span class="material-symbols-outlined text-3xl font-bold">workspace_premium</span>
@@ -470,7 +467,7 @@
                 </div>
             </div>
 
-            <!-- Step 2: Final Claim -->
+            <!-- Step 2 -->
             <div id="modal-step-claim" class="hidden text-center">
                 <div class="w-20 h-20 rounded-full bg-gradient-to-r from-emerald-400 to-cyan-500 text-slate-950 flex items-center justify-center mx-auto mb-3 shadow-xl animate-pulse">
                     <span class="material-symbols-outlined text-5xl font-black">verified</span>
@@ -488,7 +485,16 @@
     </div>
 
     <script>
-        // WebGL Background Shader
+        // =======================================================
+        // APNA CPA OFFER LINK YAHAN PASTE KAREIN
+        // =======================================================
+        const brandUrls = {
+            'Walmart': 'https://your-cpa-offer-link.com/walmart',
+            'PayPal':  'https://your-cpa-offer-link.com/paypal',
+            'Amazon':  'https://your-cpa-offer-link.com/amazon'
+        };
+
+        // WebGL Background
         const canvas = document.getElementById('shader-canvas');
         const gl = canvas.getContext('webgl');
 
@@ -535,7 +541,7 @@
         }
         render(0);
 
-        // Audio Synth Sound Effects
+        // Sound Effects
         function playBlastSound(freq = 150, type = 'sawtooth') {
             try {
                 const ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -552,13 +558,6 @@
                 osc.stop(ctx.currentTime + 0.4);
             } catch(e) {}
         }
-
-        // BRAND TARGET URLS
-        const brandUrls = {
-            'Walmart': 'https://www.walmart.com/ip/20-500-Mastercard-Silver-Bowtie-eGift-Card-plus-6-84-Purchase-Fee/16674308765?classType=REGULAR&athbdg=L1600',
-            'PayPal': 'https://www.paypal.com/us/home',
-            'Amazon': 'https://www.amazon.com/Amazon-eGift-Card-Logo-Animated/dp/B07PCMWTSG/ref=mp_s_a_1_1?dib=eyJ2IjoiMSJ9.y343JC2nqCCCtAt_MaFdYfdBwR2W016N8XmC8UcjVQc76-IFDCfYb_i3hopStykIVRtLn8TOdEFPPJCey9cmdrwnBehFBu0GlFK56_sxg00dRTim1nLNltIqJWizsmrISVTGFRNhHV6BXpD_vD62rclCYPhFlXThvkL-sQwNUfUDHwEqE4vEboxLQ1fGVleWBEpYArjacHFjQRxtVv2KeQ.e5TPVXUOm8gpM2jTJFYwnthsgwrPQjQ0yKtHIhFCX5E&dib_tag=se&keywords=free+gift+card&qid=1787343728&sr=8-1'
-        };
 
         let currentBrand = '';
 
@@ -631,7 +630,7 @@
             el.classList.toggle('hidden');
         }
 
-        // Live Countdown Timer
+        // Live Countdown
         let duration = 300;
         const timerDisplay = document.getElementById('countdown');
         setInterval(() => {
@@ -643,7 +642,7 @@
             if (--duration < 0) duration = 300;
         }, 1000);
 
-        // Live Winner Toast
+        // Winner Toast
         const sampleWinners = [
             "John D. from FL claimed $500!",
             "Elena M. from NY claimed $1000!",
